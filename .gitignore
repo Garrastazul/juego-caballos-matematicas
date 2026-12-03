@@ -1,1 +1,5 @@
 .venv/
+
+*.db
+informe_*.txt
+__pycache__/
